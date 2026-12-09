@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A letter from my heart</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      padding: 32px 16px;
+      display: grid;
+      place-items: center;
+      background:
+        radial-gradient(ellipse at top, #fff7df 0%, transparent 55%),
+        #c8b995;
+      color: #392b1d;
+      font-family: Georgia, "Times New Roman", serif;
+    }
+
+    .paper {
+      position: relative;
+      width: min(100%, 780px);
+      padding: clamp(28px, 7vw, 64px);
+      border: 1px solid #aa8e5c;
+      outline: 5px double #aa8e5c;
+      outline-offset: -13px;
+      background:
+        radial-gradient(ellipse at 10% 12%, #fff9e8 0%, transparent 42%),
+        linear-gradient(135deg, #f8edcf, #f2e3bc);
+      box-shadow: 0 22px 55px #30241255;
+      animation: arrive 900ms ease-out both;
+    }
+
+    .corner {
+      position: absolute;
+      color: #9b7847;
+      font-size: 1.5rem;
+    }
+
+    .corner.top-left { top: 18px; left: 22px; }
+    .corner.top-right { top: 18px; right: 22px; }
+    .corner.bottom-left { bottom: 18px; left: 22px; }
+    .corner.bottom-right { bottom: 18px; right: 22px; }
+
+    .seal {
+      width: 76px;
+      height: 76px;
+      margin: 0 auto 18px;
+      display: grid;
+      place-items: center;
+      border: 3px solid #8f2730;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 30%, #c95857, #8f2730 75%);
+      color: #ffe9c2;
+      font-size: 2rem;
+      box-shadow: 0 5px 10px #48221f55;
+    }
+
+    .beating-hearts {
+      margin: 0 auto 10px;
+      color: #9b3541;
+      font-size: 1.6rem;
+      letter-spacing: 10px;
+      text-align: center;
+      animation: heart-beat 800ms ease-in-out 2;
+    }
+
+    .eyebrow {
+      margin: 0;
+      color: #80643b;
+      font-size: 0.78rem;
+      font-weight: bold;
+      letter-spacing: 0.22em;
+      text-align: center;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 12px 0 8px;
+      color: #50391f;
+      font-size: clamp(2rem, 7vw, 3rem);
+      font-weight: normal;
+      text-align: center;
+    }
+
+    .rule {
+      width: 110px;
+      margin: 18px auto 28px;
+      border: 0;
+      border-top: 1px solid #a88b5c;
+    }
+
+    .letter p {
+      margin: 0 0 20px;
+      font-size: clamp(1rem, 2.5vw, 1.12rem);
+      font-style: italic;
+      font-weight: bold;
+      line-height: 1.85;
+    }
+
+    .letter p:last-child {
+      margin-bottom: 0;
+    }
+
+    .signoff {
+      margin-top: 28px;
+      color: #6e4a36;
+      font-size: 1.05rem;
+      font-style: italic;
+      text-align: right;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 28px;
+      font-family: system-ui, sans-serif;
+    }
+
+    nav a {
+      padding: 11px 20px;
+      border: 1px solid #8c6e43;
+      border-radius: 999px;
+      background: #765735;
+      color: #fff7e6;
+      font-size: 0.92rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform 180ms ease, background 180ms ease;
+    }
+
+    nav a:hover {
+      transform: translateY(-2px);
+      background: #5f4328;
+    }
+
+    nav a.back {
+      background: transparent;
+      color: #634d31;
+    }
+
+    nav a.back:hover {
+      background: #eadbb8;
+    }
+
+    nav a:focus-visible {
+      outline: 3px solid #8f2730;
+      outline-offset: 4px;
+    }
+
+    @keyframes heart-beat {
+      0%, 100% { transform: scale(1); }
+      35% { transform: scale(1.2); }
+      55% { transform: scale(0.98); }
+      75% { transform: scale(1.12); }
+    }
+
+    @keyframes arrive {
+      from { opacity: 0; transform: translateY(14px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="paper">
+    <span class="corner top-left" aria-hidden="true">❧</span>
+    <span class="corner top-right" aria-hidden="true">❧</span>
+    <span class="corner bottom-left" aria-hidden="true">❧</span>
+    <span class="corner bottom-right" aria-hidden="true">❧</span>
+
+    <div class="seal" aria-hidden="true">♥</div>
+    <div class="beating-hearts" aria-hidden="true">♡ ♥ ♡</div>
+
+    <p class="eyebrow">A letter from my heart</p>
+    <h1>My dearest AMMUZZZ</h1>
+    <hr class="rule">
+
+    <article class="letter">
+      <p>
+      
+
+Dear My Jada Kaari,</p><p>
+
+Sometimes I wonder how two people who didn't even like each other in the beginning ended up becoming such an important part of each other's lives.</p>
+<p>
+
+We first met in 5th grade, and honestly, my first impression of you was not good at all! 😂 I thought you were such an attitude girl, a topper, and a complete show-off. I didn't like you one bit. Little did I know that the girl I disliked so much would one day become one of the most special people in my life.
+
+<p>Our friendship didn't start with love and care. It started with arguments, fights, silly disagreements and endless teasing. We fought over the smallest things, but somewhere between all those fights, we slowly started liking each other. Without even realizing it, we became good friends.
+
+As time passed, we started sharing everything — our happiness, sadness, secrets, little problems and countless memories. You became someone with whom I could share so many parts of my life.
+
+Of course, our friendship was never perfect. We fought, got angry, stopped talking and even stayed away from each other for months. You found new friends, and I found new friends too. Sometimes it felt like we were becoming strangers again. But somehow, life kept bringing us back to each other. No matter how many times we drifted apart, we always found our way back.
+
+And I think that's what makes our friendship so special. We didn't have to be together every single day to remain important in each other's lives.
+
+</p><p>My Plus One and Plus Two days are especially close to my heart because I feel that's when I became even more attached to you. Those memories will always have a special place in my heart. I wish I could go back sometimes, just to relive those little moments with you once again.
+
+You know what? After all these years, I still haven't found someone quite like you. People have come into my life, friendships have changed, and time has passed, but the place you hold in my heart is different.
+
+Maybe I don't always express how much you mean to me. Maybe we don't always talk like we used to. Maybe we won't always be together like our school days. But please remember that distance, time and new chapters in life will never erase the beautiful memories we've created.
+
+When I look back at our friendship, I don't just remember a friend. I remember a little part of my childhood, my school days, my laughter, my silly fights and so many unforgettable moments.<p>
+
+If I could go back to 5th grade and meet you again, I would still choose to become your friend. Even knowing all the fights, arguments and misunderstandings waiting for us, I would still choose this friendship.
+
+Because having you in my life is one of those unexpected gifts I never knew I needed.</p>
+
+<p>I don't know where life will take us after this. We may get busy, meet new people and follow different paths. But I genuinely hope that, no matter how much life changes, we never become strangers.
+
+From being two girls who couldn't stand each other in 5th grade to becoming best friends — what a beautiful journey we've had!
+
+Thank you for being part of my childhood and for becoming such a beautiful part of my life.
+
+I may not say it every day, but you will always be special to me.</p>
+
+<p>Once my classmate, then my friend, now a part of my story that I never want to forget.</p>
+
+<p>I LOVE YOU, MY GIRL. ❤️</p>
+
+<p>YOU ARE AND ALWAYS WILL BE MY BEST FRIEND FOREVER. 🫂❤️
+
+With all my love,
+Your forever friend.</p>
+    </article>
+
+    <p class="signoff">With love,<br><i>PONNUZZ</i></p>
+
+    <nav aria-label="Page navigation">
+      <a class="back" href="index.html">Back</a>
+      <a class="next-button" href="memories.html">Next Page →</a>
+    </nav>
+  </main>
+</body>
+</html>
